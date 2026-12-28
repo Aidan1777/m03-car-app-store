@@ -14,6 +14,19 @@
       "sizeBytes": 275279448,
       "sha256": "28587d08c4de244d040ac83dfc6ef4facbdacf20b418fdbc23517c17d535bff9",
       "signerSha256": "0a66581f23082570797466164b3e486fd1489b89c6d278ad72714d5a616aeba1"
+    },
+    {
+      "id": "m03-toolbox",
+      "name": "M03 工具箱",
+      "category": "工具",
+      "description": "专为 M03 车机打造，提供车辆信息、功能增强、音效管理及应用管理等功能。",
+      "status": "published",
+      "downloadUrl": "https://car.clsta.top:83/s/8YzN8b3pvNzEKsr9CGg9wQ",
+      "packageName": "com.xiaopeng.m03toolbox",
+      "versionName": "1.86.478873",
+      "versionCode": 88,
+      "sizeBytes": 37776523,
+      "sha256": "2c5bb16ccaffde9b9d71466b05d946484bb6ee04a831ecd3c20338b55552721c"
     }
   ]
 }
