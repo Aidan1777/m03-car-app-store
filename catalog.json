@@ -6,7 +6,14 @@
       "name": "高德车道导航 M03 车机适配版",
       "category": "导航",
       "description": "专为 M03 车机打造，针对车机屏幕与操作体验进行适配，带来清晰直观的地图浏览、路线指引和车道级导航体验。",
-      "status": "draft"
+      "status": "draft",
+      "downloadUrl": "https://car.clsta.top:83/s/-odMQxIzIOg2IvqaVtmaJw",
+      "packageName": "com.xiaopeng.nav",
+      "versionName": "1.0.1.7578",
+      "versionCode": 31,
+      "sizeBytes": 275279448,
+      "sha256": "28587d08c4de244d040ac83dfc6ef4facbdacf20b418fdbc23517c17d535bff9",
+      "signerSha256": "0a66581f23082570797466164b3e486fd1489b89c6d278ad72714d5a616aeba1"
     }
   ]
 }
