@@ -27,6 +27,20 @@
       "versionCode": 88,
       "sizeBytes": 37776523,
       "sha256": "2c5bb16ccaffde9b9d71466b05d946484bb6ee04a831ecd3c20338b55552721c"
+    },
+    {
+      "id": "pengpeng-deskpet",
+      "name": "鹏鹏萌宠",
+      "category": "桌面",
+      "description": "好看的高度自定义的桌面宠物",
+      "status": "published",
+      "downloadUrl": "https://car.clsta.top:83/s/CmoXE6jR9-JgbdCBpz_beA",
+      "packageName": "com.xiaopeng.ppmc",
+      "versionName": "3.14.0",
+      "versionCode": 26,
+      "sizeBytes": 9272828,
+      "sha256": "1bd8294037ba650be9bf4ba34971fa0f65987ae53de8bda04641f363c4d012df",
+      "signerSha256": "84f5c03ba604b977c7515c47f065829f2d31c8d2c579237b22aa80d00c31d9ff"
     }
   ]
 }
