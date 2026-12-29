@@ -21,12 +21,12 @@
       "category": "工具",
       "description": "专为 M03 车机打造，提供车辆信息、功能增强、音效管理及应用管理等功能。",
       "status": "published",
-      "downloadUrl": "https://car.clsta.top:83/s/8YzN8b3pvNzEKsr9CGg9wQ",
+      "downloadUrl": "https://car.clsta.top:83/s/DJ3BwNS7FVb1k1X0Dq0zXQ",
       "packageName": "com.xiaopeng.m03toolbox",
-      "versionName": "1.86.478873",
-      "versionCode": 88,
-      "sizeBytes": 37776523,
-      "sha256": "2c5bb16ccaffde9b9d71466b05d946484bb6ee04a831ecd3c20338b55552721c"
+      "versionName": "1.88.516041",
+      "versionCode": 90,
+      "sizeBytes": 37780619,
+      "sha256": "fc09150d331dca74ebe7609f587c825cb0ccb74ad4f3ad2b79f4b19010f25ff6"
     },
     {
       "id": "pengpeng-deskpet",
